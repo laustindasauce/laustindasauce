@@ -5,22 +5,6 @@ Illinois -> Arizona -> South Carolina -> **Indiana**.
 I studied Computer Science at Arizona State University.
 Currently working as a Senior Enterprise Architect at CNA.
 
-**You can find me on** <a href="https://www.linkedin.com/in/austinbspencer/"><img src="https://i.imgur.com/OQUXwNp.jpeg" width="13px" alt="LinkedIn" > </a> {emoji}
-
-## 🎵 Music
-
-I really enjoy listening to music! My current playcount is {playcount} 🤯 . Here is what I am listening to now and also, my top artist and song of all time!
-
-| Last Listened        |
-| -------------------- |
-| ![Photo]({img})      |
-| Artist: **{artist}** |
-| Title: **{song}**    |
-
-| Top Artist                      | Top Song                    |
-| ------------------------------- | --------------------------- |
-| Artist: **{topArtist}**         | Artist: **{topSongArtist}** |
-| Streams: **{topArtistStreams}** | Title: **{topSongName}**    |
 
 <!-- ## &#x1f4c8; GitHub Stats -->
 
