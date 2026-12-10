@@ -5,27 +5,6 @@ Illinois -> Arizona -> South Carolina -> **Indiana**.
 I studied Computer Science at Arizona State University.
 Currently working as a Senior Enterprise Architect at CNA.
 
-**You can find me on** <a href="https://www.linkedin.com/in/austinbspencer/"><img src="https://i.imgur.com/OQUXwNp.jpeg" width="13px" alt="LinkedIn" > </a> :grin:
-
-## 🎵 Music
-
-I really enjoy listening to music! My current playcount is 88087 🤯 . Here is what I am listening to now and also, my top artist and song of all time!
-
-| Last Listened        |
-| -------------------- |
-| ![Photo](https://lastfm-img.freetls.fastly.net/i/u/174s/3c31d62d270545e19bc630db036b9085.jpg)      |
-| Artist: **Macklemore** |
-| Title: **Can't Hold Us (feat. Ray Dalton)**    |
-
-| Top Artist                      | Top Song                    |
-| ------------------------------- | --------------------------- |
-| Artist: **Luke Christopher**         | Artist: **Lauv** |
-| Streams: **4076** | Title: **I Like Me Better**    |
-
-<!-- ## &#x1f4c8; GitHub Stats -->
-
-<!-- **NOTE: 'Most Used Languages' does not indicate my skill level, it is purely showing the amount of each language I have coded in my *public* repositories** -->
-
 <!-- **NOTE: A large chunk of my coding work can be found in my organizations! You can find them on left side of my profile page or right here:** {emoji} -->
 
 <!-- - [![ASU][1.0]][5]
